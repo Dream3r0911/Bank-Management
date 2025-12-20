@@ -1,5 +1,11 @@
 package com.bank.service;
 
 public interface BankService {
-    public void createAccount();
+    void createAccount();
+
+    void depositMoney();
+    void withdrawMoney();
+    void showAccountDetails();
+    void showAllAccounts();
+    void showTransactions();
 }

@@ -40,7 +40,7 @@ BankManagementSystem
 ├── repository
 │ └── BankRepository.java
 │
-├── exception
+    ├── exception
 │ ├── InsufficientBalanceException.java
 │ ├── AccountNotFoundException.java
 │ └── InvalidInputException.java

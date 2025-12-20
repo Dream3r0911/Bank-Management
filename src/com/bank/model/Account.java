@@ -54,15 +54,15 @@ public class Account {
         this.balance += val;
     }
 
-    public String withdraw(double val){
-        if(balance < val){
-//            System.out.println("Balance is low");
-            return "Balance is low";
-        }else{
-            this.balance -= val;
-            return  "Successfully Withdrawn";
-        }
-    }
+//    public String withdraw(double val){
+//        if(balance < val){
+////            System.out.println("Balance is low");
+//            return "Balance is low";
+//        }else{
+//            this.balance -= val;
+//            return  "Successfully Withdrawn";
+//        }
+//    }
 
     @Override
     public String toString() {
