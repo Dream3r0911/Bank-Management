@@ -35,7 +35,11 @@ public class BankApplication {
                 int choice = 0;
                 System.out.print("Choice: ");
 
+//                if(sc.hasNextInt()){
+//                    choice = sc.nextInt();
+//                }
                 choice = sc.nextInt();
+
                 sc.nextLine();
 
                 switch (choice){
@@ -69,40 +73,12 @@ public class BankApplication {
                 System.out.println();
             }catch (InputMismatchException e){
                 System.out.println(e + " : Invalid Input");
+                sc.nextLine();
             }catch (Exception e){
                 System.out.println(e);
             }
 
 
         }
-
-
-
-//        boolean run = true;
-//        while(run){
-//            try{
-//                bs.createAccount();
-//
-//                bs.showAccountDetails();
-//
-//                bs.depositMoney();
-//
-//                bs.showAccountDetails();
-//
-//                bs.withdrawMoney();
-//
-//                bs.showAccountDetails();
-//
-//                bs.showAllAccounts();
-//
-//                run = false;
-//
-//            }catch (Exception e){
-//                System.out.println(e);
-//                run = true;
-//            }
-//        }
-
-
     }
 }

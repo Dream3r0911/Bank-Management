@@ -167,8 +167,13 @@ public class BankServiceImpl implements BankService{
     @Override
     public void showTransactions(){
         sc.nextLine();
-        System.out.println("Enter account number to check details: ");
+        System.out.print("Enter account number to check details: ");
         String accn = sc.nextLine();
+
+        System.out.print("Enter Page number to view from: ");
+        int pagen = sc.nextInt();
+
+        int recPerPage = 2;
 
         if(BankRepository.accounts.containsKey(accn)){
 //            Account acc = BankRepository.accounts.get(accn);
@@ -180,7 +185,7 @@ public class BankServiceImpl implements BankService{
 //                System.out.println(BankRepository.transactions.get(i));
 //            }
 
-            for(int i = 0; i < BankRepository.transactions.get(accn).size(); i++){
+            for(int i = recPerPage * (pagen - 1); i < Math.min(recPerPage * (pagen - 1) + recPerPage, BankRepository.transactions.get(accn).size()) ; i++){
                 System.out.println(BankRepository.transactions.get(accn).get(i));
             }
 
